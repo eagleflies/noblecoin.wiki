@@ -49,4 +49,4 @@ This is the procedure:
  6. close PoW wallet
  7. start PoS wallet and go to console
  8. type 'importprivkey priv_key' for each key from text file
- 9. after you finish importing all private keys your PoS wallet should show same balance as your PoW wallet
+ 9. after you finish importing all private keys your PoS wallet should show same balance as your PoW wallet. please let me know if you notice any difference
