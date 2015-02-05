@@ -27,4 +27,7 @@ For longer explanation please check [Joe's post](https://bitcointalk.org/index.p
  1. Just check if everything seems to work e.g. if transactions work etc.
 
 ## HOWTO check if money from real wallet was properly sent to new blockchain
- When coin migrates from PoW to PoS it is possible to do the swap "via an exchange" 
+ When coin migrates from PoW to PoS it is possible to do the swap "via an exchange" or "off exchange". Here is list of differences:
+* "via an exchange" forces users to send all their money to specified exchange. if someone does not do it he is stuck with his money on previous blockchain which effectively means he lost it. 
+* with "exchange swap" an exchange usually expects to be paid something.
+* "off exchange swap" allows users to choose if they want to send their money to an exchange and let exchange handle it. but they can also decide to do the swap by themselves without any time limit. this means if someone was on long holidays and he checks noblecoin's thread in 6 months he can still use his funds with the new wallet.
