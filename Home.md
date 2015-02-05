@@ -14,7 +14,8 @@ For longer explanation please check [Joe's post](https://bitcointalk.org/index.p
 **In short - do not send to your wallet amounts bigger than 2 000 000 of coins. If you receive bigger amount make sure to split it into several smaller transactions.**
 
 ### Proposed tests
- 1. If you hold any Noblecoins please check second part of this doc to learn how to regain it on test network.
- 2. Try staking your coins. To stake you just need to have any coins in a wallet and keep it online. 
- 1. if you hold more than 2 000 000 coins in your wallet spread it over several transactions of different sizes e.g. 5 000, 10 000, 50 000, 100 000, 200 000, 500 000, 1 000 000, 1 500 000, 2 000 000, 3 000 000, 5 000 000. Then keep your wallet online for a while and observe if staking occurs. If possible monitor which address was staking and maybe make some notes and share them.
- 2. if you hold less than 2 000 000 also try staking. 
+ 0. **In this paragraph we talk only about test wallet (PoS wallet) and test money**
+ 1. If you hold any Noblecoins please check second part of this doc to learn how to regain them on test network. If you do not have any coins yet please let me know and I will send you some test money.
+ 2. Try staking your coins. To stake you just need to have any coins in a wallet and keep it online. If you cannot keep your computer online 24x7 then do not despair. Just run it whenever you can. If you notice staking happened please consider making notes - just go to 'Transactions' tab and check information which is there.
+ 3. If you hold more than 2 000 000 coins in your wallet spread it over several transactions of different sizes e.g. 5 000, 10 000, 50 000, 100 000, 200 000, 500 000, 1 000 000, 1 500 000, 2 000 000, 3 000 000, 5 000 000 etc. Then keep your wallet online for a while and observe if staking occurs. If possible monitor which address was staking and maybe make some notes and share them.
+4. After a while you can consider making changes to your staking pattern e.g. if previously you were keeping wallet online for 48h and noticed transaction with 1 000 000 NOBL stakes every 10h and transaction with 100 000 stakes every 20h then you can make some changes to see what happens e.g. close the wallet for 12-24h and see how this affects staking afterwards. 
