@@ -23,5 +23,8 @@ For longer explanation please check [Joe's post](https://bitcointalk.org/index.p
 ### Proposed tests - PoW
  1. Feel free to start PoW mining as well. To do this simply go to the Help/Debug window/Console and type "_setgenerate true_" or "_setgenerate true number_of_cpu_cores_". The former simply makes your computer to use all available CPUs to mine while with the latter you can specify how many CPU cores should be doing this. If former slows your computer too much you can try "_setgenerate true 1_". To switch PoW mining completely run "_setgenerate false_".
 
+### Proposed tests - standard wallet functionality
+ 1. Just check if everything seems to work e.g. if transactions work etc.
+
 ## HOWTO check if money from real wallet was properly sent to new blockchain
  When coin migrates from PoW to PoS it is possible to do the swap "via an exchange" 
