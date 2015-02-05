@@ -14,3 +14,16 @@
 5 - Type 'listunspent' command which is going to show list of all transactions which you received
 ![](http://s24.postimg.org/pukw4ej9h/image.png)
 
+6 - Now you should see list of transactions. In my case there were two transactions (notice numbers '1' and '2' in blue color). For each row starting with 'tx' you need to issue command 'gettransaction' which returns 'address'. Then type 'dumpprivkey' for each address.
+![](http://s22.postimg.org/jui0wvmtt/b71.png). 
+
+7 - I have used 'notepad' as a temporary storing place for private keys.
+![](http://s27.postimg.org/5wnwrtdtf/b111.png)
+
+8 - Close noblecoin-qt when all private keys are gathered.
+
+9 - Start noblecoin-qt PoS version. 
+![](http://s15.postimg.org/ai9gmnl4r/b12.png)
+
+10 - Go to 'console' and for each private key issue 'importprivatekey' command
+![](http://s4.postimg.org/ksd4flky5/b151.png)
