@@ -10,14 +10,32 @@
 ```
 
 ## Preliminary - installation of script and Perl interpreter if needed
-1. Script '_getkeys.pl_' is part of PoS wallet. It resides under _/contrib/wallettools/_ subdirectory. You can download  [eagle.zip](https://github.com/eagleflies/noblecoin/archive/eagle.zip) file containing source code of whole wallet or copy-paste  [script file](https://github.com/eagleflies/noblecoin/blob/63b7d71fd00cf0cc4b47cec97ba47e5d15a70e0d/contrib/wallettools/getkeys.pl)
-
- 1. Script is written in perl so you need Perl interpretter to run it. If you are under windows chances you have it are slim, but let us make sure:
- 2. Click on 'Start' button and type 'cmd' in 'Search programs and files'. This should start console under windows.
- 3. Type '_perl -v_' and see what it produces. If there was an error you need to install Perl interpretter. If you have it then go to point [6].
- 4. Go to [Strawberry perl website](http://strawberryperl.com/) and choose either 32/64 bit version depending on your Operating System. Download and install it.
- 5. Execute once more 'perl -v'. This should now show you which version of Perl was installed.
+ 1. Script '_getkeys.pl_' is part of PoS wallet. It resides under _/contrib/wallettools/_ subdirectory. You can download  [eagle.zip](https://github.com/eagleflies/noblecoin/archive/eagle.zip) file containing source code of whole wallet or copy-paste  [script file](https://github.com/eagleflies/noblecoin/blob/63b7d71fd00cf0cc4b47cec97ba47e5d15a70e0d/contrib/wallettools/getkeys.pl)
+ 2. Script is written in perl so you need Perl interpretter to run it. If you are under windows chances you have it are slim, but let us make sure:
+ 3. Click on 'Start' button and type 'cmd' in 'Search programs and files'. This should start console under windows.
+ 4. Type '_perl -v_' and see what it produces. If there was an error you need to install Perl interpretter. If you have it then go to point [6].
+ 5. Go to [Strawberry perl website](http://strawberryperl.com/) and choose either 32/64 bit version depending on your Operating System. Download and install it.
+ 6. Execute once more 'perl -v'. This should now show you which version of Perl was installed.
  
 ## Importing private keys with script's help
  * Make sure preliminary steps are met: noblecoind from non-PoS wallet is running, '_getkeys.pl_' and Perl interpreter are installed
+ 1. Start '_cmd_' console
+ 2. Execute script typing '[path_to_getkeys.pl] [path_to_noblecoind] -> this has to be noblecoind from non-PoS wallet, same one you have just started. 
+
+This should produce an output like that:
+```
+C:\deps>get_keys.pl C:\deps\NobleCoin-Qt-v1.0\noblecoind.exe
+Found 2 transactions.
+Found 2 addresses.
+----------------------
+This is list of commands you need to run in PoS wallet
  
+importprivkey P4wqiJQmXcFR6Jc47goUxyUaXmhUHKFsZ1tWtDhTodEzVd2etBWr
+importprivkey P9FSWfsr5ehHjUJgHSSpCZkJEWgNSvyEhk3kGM2NUxBPp9v5dhhX
+ 
+```
+
+ 3. Now it is time to stop noblecoind belonging to non-PoS version of wallet which is running in background and start new PoS wallet. To do this either issue 'noblecoind stop' command from console or simply press 'Ctrl-C' to kill the noblecoind.
+ 4. **Start 'noblecoin-qt' belonging to PoS wallet**.
+ 5. Open console in 'noblecoin-qt' and issue 'importprivkey' commands produced by script. 
+ 6. You should see your full balance.
