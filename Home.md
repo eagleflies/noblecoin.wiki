@@ -31,10 +31,9 @@ For longer explanation please check [Joe's post](https://bitcointalk.org/index.p
 * "via an exchange" forces users to send all their money to specified exchange. if someone does not do it he is stuck with his money on previous blockchain which effectively means he lost it. 
 * with "exchange swap" an exchange usually expects to be paid something.
 * "off exchange swap" allows users to choose if they want to send their money to an exchange and let exchange handle it. but they can also decide to do the swap by themselves without any time limit. this means if someone was on long holidays and he checks noblecoin's thread in 6 months he can still use his funds with the new wallet.
-* "off exchange swap" 
+* "off exchange swap" gives us more opportunities for testing. 
 
 ### Brief explanation how the switch from old blockchain to new blockchain happens
-Before new blockchain is initiated fairglu, who runs blockexplorer for noble, will take snapshot of current (PoW) blockchain and send me the script having information about all non empty addresses. First 11 blocks of new blockchain I will do premine of 2.2 bln coins. This is more than current 2 bln and the surplus will be used for tests and will also send test money to people on request. Then after the premine is confirmed standard PoW will begin with PoW reward being 2 000 coins per block (this may change after tests). When premine is confirmed I will run a script provided by fairglu to distribute the coins over new blockchain. 
-Exchanges and external parties
+Before new blockchain is initiated fairglu, who runs blockexplorer for noble, will take snapshot of current (PoW) blockchain and send me the script having information about all non empty addresses. First 11 blocks of new blockchain will be premine of 2.2 bln coins. This is more than current 2 bln and the surplus will be used for tests and will also send test money to people on request. Then after the premine is confirmed standard PoW will begin with PoW reward being 2 000 coins per block (this may change after tests). When premine is confirmed I will run a script provided by fairglu to distribute the coins over new blockchain. When we do the switch for real exchanges and other external parties will be notified in advance so they can perform wallet upgrade on time.
 
 ### Brief explanation of a procedure to use your money on new blockchain (PoS wallet)
