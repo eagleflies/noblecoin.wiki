@@ -34,6 +34,19 @@ For longer explanation please check [Joe's post](https://bitcointalk.org/index.p
 * "off exchange swap" gives us more opportunities for testing. 
 
 ### Brief explanation how the switch from old blockchain to new blockchain happens
-Before new blockchain is initiated fairglu, who runs blockexplorer for noble, will take snapshot of current (PoW) blockchain and send me the script having information about all non empty addresses. First 11 blocks of new blockchain will be premine of 2.2 bln coins. This is more than current 2 bln and the surplus will be used for tests and will also send test money to people on request. Then after the premine is confirmed standard PoW will begin with PoW reward being 2 000 coins per block (this may change after tests). When premine is confirmed I will run a script provided by fairglu to distribute the coins over new blockchain. When we do the switch for real exchanges and other external parties will be notified in advance so they can perform wallet upgrade on time.
+Before new blockchain is initiated _fairglu_, who runs blockexplorer for noble, will take snapshot of current (PoW) blockchain and send me the script having information about all non empty addresses. First 11 blocks of new blockchain will be premine of 2.2 bln coins. This is more than current 2 bln and the surplus will be used for tests and will also send test money to people on request. Then after the premine is confirmed standard PoW will begin with PoW reward being 2 000 coins per block (this may change after tests). When premine is confirmed I will run a script provided by fairglu to distribute the coins over new blockchain. When we do the switch for real exchanges and other external parties will be notified in advance so they can perform wallet upgrade on time.
 
-### Brief explanation of a procedure to use your money on new blockchain (PoS wallet)
+### Explanation of a procedure to use your money on new blockchain (PoS wallet)
+Noblecoin's wallet uses file called _wallet.dat_ to keep private keys which allow to spend money. To be able to use money on PoS wallet one needs to get list of all private keys from PoW wallet and then to import each key into PoS wallet.
+
+This is the procedure:
+ 0. **Security advice - any virtual currency wallet should be kept on a reasonable safe computer. You should also backup your wallet.dat file on regular basis.**
+ 1. Start your PoW wallet and go to console
+ 2. enter "_listunspent_" - this command provides list of all incoming transactions 
+ 3. for each transaction run "_gettransaction transaction_id_" 
+ 4. for each address produced by "_gettransaction_" run "_dumpprivkey address_"
+ 5. put all private keys into text file. do not save this file. just keep it open for a while. 
+ 6. close PoW wallet
+ 7. start PoS wallet and go to console
+ 8. type 'importprivkey priv_key' for each key from text file
+ 9. after you finish importing all private keys your PoS wallet should show same balance as your PoW wallet
