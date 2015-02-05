@@ -9,7 +9,7 @@ PoS creates transactions in process called staking. Each online wallet containin
 
 PoS II addresses this issue by providing an incentive for big transactions to be spread over several transactions not bigger than 2 000 000 coins (0.1% of total amount). For example if someone bought 5 000 000 coins on exchange and sent the money to his wallet in one transaction he will earn less interest than if he spread 5 000 000 of coins into three transactions each smaller than 2 000 000. Also the higher the amount of coins the more often wallet should be online. 
 
-For longer explanation please check [Joe's post](https://bitcointalk.org/index.php?topic=402667.msg10326654#msg10326654). Joe is the author of PoS II.
+For longer explanation please check [Joe's post](https://bitcointalk.org/index.php?topic=402667.msg10326654#msg10326654). Joe is the author of PoS II and is helping with this migration.
 
 **In short - do not send to your wallet amounts bigger than 2 000 000 of coins. If you receive bigger amount make sure to split it into several smaller transactions.**
 
