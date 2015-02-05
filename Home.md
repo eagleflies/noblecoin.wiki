@@ -39,8 +39,9 @@ Before new blockchain is initiated _fairglu_, who runs blockexplorer for noble, 
 ### Explanation of a procedure to use your money on new blockchain (PoS wallet)
 Noblecoin's wallet uses file called _wallet.dat_ to keep private keys which allow to spend money. To be able to use money on PoS wallet one needs to get list of all private keys from PoW wallet and then to import each key into PoS wallet.
 
-This is the procedure:
- 0. **Security advice - any virtual currency wallet should be kept on a reasonable safe computer. You should also backup your wallet.dat file on regular basis.**
+**Security advice - any virtual currency wallet should be kept on a reasonable safe computer. You should also backup your wallet.dat file on regular basis.**
+
+Procedure to get access to your money on PoS wallet:
  1. Start your PoW wallet and go to console
  2. enter "_listunspent_" - this command provides list of all incoming transactions 
  3. for each transaction run "_gettransaction transaction_id_" 
