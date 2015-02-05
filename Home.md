@@ -15,7 +15,7 @@ For longer explanation please check [Joe's post](https://bitcointalk.org/index.p
 
 ### Proposed tests - PoS
  0. **In this paragraph we talk only about test wallet (PoS wallet) and test money**
- 1. If you hold any Noblecoins please check second part of this doc to learn how to regain them on test network. If you do not have any coins yet please let me know and I will send you some test money.
+ 1. If you hold any Noblecoins please check second part of this doc to learn how put them on test network. If you do not have any coins yet please let me know and I will send you some test money.
  2. Try staking your coins. To stake you just need to have any coins in a wallet and keep it online. If you cannot keep your computer online 24x7 then do not despair. Just run it whenever you can. If you notice staking happened please consider making notes - just go to 'Transactions' tab and check information which is there.
  3. If you hold more than 2 000 000 coins in your wallet spread it over several transactions of different sizes e.g. 5 000, 10 000, 50 000, 100 000, 200 000, 500 000, 1 000 000, 1 500 000, 2 000 000, 3 000 000, 5 000 000 etc. Then keep your wallet online for a while and observe if staking occurs. If possible monitor which address was staking and maybe make some notes and share them.
  4. After a while you can consider making changes to your staking pattern e.g. if previously you were keeping wallet online for 48h and noticed transaction with 1 000 000 NOBL stakes every 10h and transaction with 100 000 stakes every 20h then you can make some changes to see what happens e.g. close the wallet for 12-24h and see how this affects staking afterwards. 
@@ -31,3 +31,10 @@ For longer explanation please check [Joe's post](https://bitcointalk.org/index.p
 * "via an exchange" forces users to send all their money to specified exchange. if someone does not do it he is stuck with his money on previous blockchain which effectively means he lost it. 
 * with "exchange swap" an exchange usually expects to be paid something.
 * "off exchange swap" allows users to choose if they want to send their money to an exchange and let exchange handle it. but they can also decide to do the swap by themselves without any time limit. this means if someone was on long holidays and he checks noblecoin's thread in 6 months he can still use his funds with the new wallet.
+* "off exchange swap" 
+
+### Brief explanation how the switch from old blockchain to new blockchain happens
+Before new blockchain is initiated fairglu, who runs blockexplorer for noble, will take snapshot of current (PoW) blockchain and send me the script having information about all non empty addresses. First 11 blocks of new blockchain I will do premine of 2.2 bln coins. This is more than current 2 bln and the surplus will be used for tests and will also send test money to people on request. Then after the premine is confirmed standard PoW will begin with PoW reward being 2 000 coins per block (this may change after tests). When premine is confirmed I will run a script provided by fairglu to distribute the coins over new blockchain. 
+Exchanges and external parties
+
+### Brief explanation of a procedure to use your money on new blockchain (PoS wallet)
