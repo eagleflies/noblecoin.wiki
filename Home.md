@@ -41,3 +41,7 @@ Noblecoin's wallet uses file called _wallet.dat_ to keep private keys which allo
 
 **Security advice - any virtual currency wallet should be kept on a reasonable safe computer. You should also backup your wallet.dat file on regular basis.**
 
+### Access your coins on new blockchain
+* My recommendation is to follow [importing private keys using a script](https://github.com/eagleflies/noblecoin/wiki/Importing-private-keys-using-a-script) procedure. 
+* Alternatively please follow [manual procedure](https://github.com/eagleflies/noblecoin/wiki/Manual-way-of-importing-private-keys)
+* When we do the switch for real it will be also possible just to send money before the switch happens to an exchange and they will take care of assigning coins on new blockchain.
