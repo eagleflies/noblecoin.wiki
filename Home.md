@@ -43,7 +43,7 @@ Noblecoin's wallet uses file called _wallet.dat_ to keep private keys which allo
 
 ### Access your coins on new blockchain
 
-* My recommendation is to follow [Importing keys from old wallet using -salvagewallet](https://github.com/eagleflies/noblecoin/wiki/Importing-private-keys-from-old-nonPOS-wallet.dat-using--salvagewallet-option)
+* My recommendation is to follow [Importing keys using -salvagewallet option](https://github.com/eagleflies/noblecoin/wiki/Importing-private-keys-from-old-wallet.dat-using---salvagewallet-option)
 * Alternatively you can follow [importing private keys using a script procedure](https://github.com/eagleflies/noblecoin/wiki/Importing-private-keys-using-a-script) 
 * Or do everything manually [manual procedure](https://github.com/eagleflies/noblecoin/wiki/Manual-way-of-importing-private-keys)
 * When we do the switch for real it will be also possible just to send money before the switch happens to an exchange and they will take care of assigning coins on new blockchain.
