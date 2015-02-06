@@ -1,7 +1,7 @@
 ## Preliminary steps - installation of noblecoind from current (non-PoS) wallet and how to run it.
  1. Check if you have current (non PoS) version of wallet installed. If not download it from [webpage](http://www.noblemovement.com/downloads/NobleCoin-Qt-v1.0.zip) and unpack.
- 2. Click on 'Start' button and type 'cmd' in 'Search programs and files'. This should start console in windows.
- 3. Now we are going to start noblecoind using console. This is preferred way since you are going to see what error occurred if anything wrong happened. You need to know in which directory '_noblecoind_' is located and run it from console: '_C:/[path_to_noblecoind]/noblecoind_'.
+ 2. Click on 'Start' button and type '_cmd_' in 'Search programs and files'. This should start console in windows.
+ 3. Now we are going to start _noblecoind_ using console. This is preferred way since you are going to see what error occurred if anything wrong happened. You need to know in which directory '_noblecoind_' is located and run it from console: '_C:/[path_to_noblecoind]/noblecoind_'.
  4. If something goes wrong chances are you need to modife 'noblecoin.conf. Below you can see an example:
 ```
       rpcuser=noblecoinrpc
