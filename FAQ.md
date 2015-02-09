@@ -6,5 +6,7 @@ A: You made a mistake since **it is not possible to send money directly from non
 3. Open old wallet (non-PoS) go to console and type 'importprivkey [address]'. You should see your balance back to normal now. 
 
 Q: I have just started my wallet for first time and it does not sync. Do you know if anyone had to do anything to make the wallet sync?
-A: Your client should discover addresses of other clients via IRC. But this can take some time as sometimes client fails when connecting to IRC server and needs to wait to re-try. If you do not want to wait close the client and start it again using command 'noblecoin-qt -addnode=104.236.195.137'
-
+A: Your client should discover addresses of other clients via IRC. But this can take some time as sometimes client fails when connecting to IRC server and needs to wait to re-try. If you do not want to wait close the client and start it again using command 
+```
+   noblecoin-qt -addnode=104.236.195.137'
+```
