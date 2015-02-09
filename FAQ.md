@@ -16,9 +16,27 @@ A: Your client should discover addresses of other clients via IRC. But this can 
 
 ***
 
-Q: I am not sure if I should try PoW mining as my computer is not that powerful.
+Q: I am not sure if I should try **PoW mining** as my computer is not that powerful.
 
 A: Please try it. Our PoW difficulty is quite low which means even with low end machine you should be able to mine a block from time to time.
 
 ***
+
+Q: the importing the .dat thing scares me slightly! plus my funds aren't here and are encrypted! I still don't quite get how it works. I think **what I don't understand is that will my funds be moved to the new blockchain, or exist on both**
+
+A: the way it works is
+
+1. you had some funds on real blockchain
+
+2. we took snapshot of PoW blockchain just before PoS blockchain was started
+
+3. we did premine on test blockchain
+
+4. it was used to distribute funds on new blockchain
+
+5. same addresses are used on new blockchain
+
+6. so when you import private keys into new wallet you get access to your funds and you should see exactly same number of coins. both blockchains are independent
+
+
 
