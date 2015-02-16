@@ -18,7 +18,7 @@
  6. Execute once more 'perl -v'. This should now show you which version of Perl was installed.
  
 ## Importing private keys with script's help
- * Make sure preliminary steps are met: noblecoind from non-PoS wallet is running, '_getkeys.pl_' and Perl interpreter are installed
+ * Make sure preliminary steps are met: noblecoind from non-PoS wallet is running, '_getkeys.pl_' and Perl interpreter are installed, also make sure to unlock your wallet if it is encrypted.
  1. Start '_cmd_' console
  2. Execute script typing '[path_to_getkeys.pl] [path_to_noblecoind] -> this has to be noblecoind from non-PoS wallet, same one you have just started. 
 
