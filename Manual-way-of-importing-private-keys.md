@@ -36,5 +36,5 @@
 9 - Start noblecoin-qt PoS version. 
 ![](http://s15.postimg.org/ai9gmnl4r/b12.png)
 
-10 - Go to 'console' and for each private key issue 'importprivatekey' command
+10 - Go to 'console' and for each private key issue 'importprivkey' command
 ![](http://s4.postimg.org/ksd4flky5/b151.png)
