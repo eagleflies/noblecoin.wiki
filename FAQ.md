@@ -26,17 +26,17 @@ Q: the importing the .dat thing scares me slightly! plus my funds aren't here an
 
 A: the way it works is
 
-1. you had some funds on real blockchain
+1. you had some funds on PoW blockchain
 
-2. we took snapshot of PoW blockchain just before PoS blockchain was started
+2. new PoS blockchain was started and premine was made
 
-3. we did premine on test blockchain
+3. we took snapshot of PoW blockchain at height #534500 (approx. at 5PM GMT on 4th of March)
 
-4. it was used to distribute funds on new blockchain
+4. premine was used to distribute funds on new blockchain
 
 5. same addresses are used on new blockchain
 
-6. so when you import private keys into new wallet you get access to your funds and you should see exactly same number of coins. both blockchains are independent
+6. so when you import private keys into new wallet you get access to your funds and you should see exactly same number of coins. however both blockchains are independent. 
 
 
 
