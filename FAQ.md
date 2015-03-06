@@ -1,3 +1,19 @@
+Q: How to execute -salvagewallet under windows
+
+A: My POW .dat with my coins in it caused the  POS qt to crash before it could load.  Here is what a friend of mine suggested to do which worked:
+
+1. create a shortcut to the POS qt
+
+2. right click the new shortcut and select properties
+
+3. type **-salvagewallet** at the end TARGET field
+
+Here is an example of what it should look like:
+"C:\Users\Ghepetto\Desktop\noble\noblecoin-qt.exe" -salvagewallet
+
+4. click the **shortcut** and all your coins should be there
+
+
 Q: I have just started my wallet for first time and **it does not sync**. Do you know if anyone had to do anything to make the wallet sync?
 
 A: Your client should discover addresses of other clients via IRC. But this can take some time as sometimes client fails when connecting to IRC server and needs to wait to re-try. If you do not want to wait close the client and start it again using command 
