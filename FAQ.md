@@ -13,6 +13,7 @@ Here is an example of what it should look like:
 
 4. click the **shortcut** and all your coins should be there
 
+***
 
 Q: I have just started my wallet for first time and **it does not sync**. Do you know if anyone had to do anything to make the wallet sync?
 
