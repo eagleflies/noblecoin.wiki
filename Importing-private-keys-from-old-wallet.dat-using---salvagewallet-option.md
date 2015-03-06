@@ -6,8 +6,8 @@
  1. [Windows 7] from _C:\Users\username\Appdata\Roaming\Noblecoin_ into _C:\Users\username\Appdata\Roaming\NoblecoinPOS_
  2. [Linux] from _~/.noblecoin_ into _~/.noblecoinPOS_ 
 5. Start PoS-wallet 
-5.1 [Windows 7] start 'cmd' and run **_noblecoin-qt -salvagewallet_** 
-5.2 [Linux] run **_noblecoind -salvagewallet_**
+ 1. [Windows 7] start **_'cmd'_** and run **_noblecoin-qt -salvagewallet_** 
+ 2. [Linux] run **_noblecoind -salvagewallet_**
 6. If you do not see any errors go and check if balance displayed by new PoS-wallet is same as was on old one.
 
 
