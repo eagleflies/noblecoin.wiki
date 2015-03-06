@@ -8,8 +8,8 @@ A: My POW .dat with my coins in it caused the  POS qt to crash before it could l
 
 3. type **-salvagewallet** at the end TARGET field
 
-Here is an example of what it should look like:
-"C:\Users\Ghepetto\Desktop\noble\noblecoin-qt.exe" -salvagewallet
+ Here is an example of what it should look like:
+ "C:\Users\Ghepetto\Desktop\noble\noblecoin-qt.exe" -salvagewallet
 
 4. click the **shortcut** and all your coins should be there
 
