@@ -1,5 +1,5 @@
 Q: So I have to do to stake out a configuration file?
-[
+
 A: No you don't. Staking happens automatically. 
 Following conditions must be met:
 
