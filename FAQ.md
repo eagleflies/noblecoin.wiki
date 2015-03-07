@@ -1,3 +1,16 @@
+Q: So I have to do to stake out a configuration file?
+[
+A: No you don't. Staking happens automatically. 
+Following conditions must be met:
+
+- you need some coins in your wallet
+- coins have to be more than 2 hours old
+- wallet has to be open and stay online for some time since you are competing with other wallets
+- make sure clock shows correct time. recommended way to have clock show correct time is to configure your computer to sync it automatically
+
+***
+
+
 Q: How to execute -salvagewallet under windows
 
 A: My POW .dat with my coins in it caused the  POS qt to crash before it could load.  Here is what a friend of mine suggested to do which worked:
