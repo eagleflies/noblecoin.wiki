@@ -9,6 +9,17 @@
  8. type 'importprivkey priv_key' for each key from text file
  9. after you finish importing all private keys your PoS wallet should show same balance as your PoW wallet. please let me know if you notice any difference
 
+# Slightly modified manual procedure
+ 1. Start your PoW wallet and go to console
+ 2. enter "_listreceivedbyaddress 1 true_" - this produces list of both empty and non empty addresses in your wallet
+ 3. [ REMOVED ]
+ 4. for each address produced by "_listreceivedbyaddress_" run "_dumpprivkey address_"
+ 5. put all private keys into text file. do not save this file. just keep it open for a while. 
+ 6. close PoW wallet
+ 7. start PoS wallet and go to console
+ 8. type 'importprivkey priv_key' for each key from text file
+ 9. after you finish importing all private keys your PoS wallet should show same balance as your PoW wallet. please let me know if you notice any difference
+
 # Detailed manual procedure
 
 1 - Start current Noble wallet (PoW)
