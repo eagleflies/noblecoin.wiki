@@ -1,0 +1,1 @@
+# Placeholder for all ideas from Noblecoin's thread related to future
