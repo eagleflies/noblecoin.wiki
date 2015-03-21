@@ -1,4 +1,4 @@
-# Placeholder for all ideas from Noblecoin's thread related to future
+# Placeholder for all ideas about Noblecoin's future
 
 ***
 
