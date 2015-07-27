@@ -14,7 +14,7 @@ Bounty **#3**
 
 Build a irc link into the new wallet
 
-Reward: ?
+Reward: 1000000
 
 Supporters: ?
 
@@ -26,11 +26,11 @@ Bounty **#2**
 
 Change wallet layout to look nicer using images which were in PoW wallet. I am considering working on this. Is anyone interested in such item? Anyone would like to support it?
 
-Reward: ?
+Reward: 1500000
 
 Supporters: ?
 
-Proposed by: eagleflies
+Proposed by: eagleflies, Fishmaster42
 
 ---
 
