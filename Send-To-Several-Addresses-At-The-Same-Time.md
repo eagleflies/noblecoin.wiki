@@ -26,3 +26,6 @@ Let’s say you have several employees that you pay in NOBL and you want to pay 
 
 9) Click “OK” to confirm the transaction fee and complete the multiple send.
 ![](https://github.com/eagleflies/noblecoin/blob/eagle/doc/wiki-images/sendmultiple9.jpg)
+
+***
+Help page created by HR (https://bitcointalk.org/index.php?action=profile;u=251077)
