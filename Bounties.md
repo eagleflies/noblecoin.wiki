@@ -2,7 +2,7 @@ Bounty **#4**
 
 Add click able help into wallet that brings you to a page and explains how to use the wallet in detail
 
-Reward: ?
+Reward: 1000000
 
 Supporters: ?
 
