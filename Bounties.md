@@ -1,0 +1,26 @@
+Bounty **#2**
+
+Change wallet layout to look nicer using images which were in PoW wallet. I am considering working on this. Is anyone interested in such item? Anyone would like to support it?
+
+Reward: ?
+
+Supporters: ?
+
+Proposed by: eagleflies
+
+---
+
+Bounty **#1**
+
+Create documentation with images showing how to create several receiving addresses and how to split big transaction into several smaller ones within single transaction. This is the piece that HR has almost finished so I guess he will be the taker.
+
+Reward: **50 000 NOBLE**
+
+Proposed and supported by: eagleflies
+
+Executed by: **HR**
+
+---
+
+
+
