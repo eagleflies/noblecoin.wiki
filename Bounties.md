@@ -1,3 +1,27 @@
+Bounty **#4**
+
+Add click able help into wallet that brings you to a page and explains how to use the wallet in detail
+
+Reward: ?
+
+Supporters: ?
+
+Proposed by: **Fishmaster42**
+
+---
+
+Bounty **#3** 
+
+Build a irc link into the new wallet
+
+Reward: ?
+
+Supporters: ?
+
+Proposed by: **Fishmaster42**
+
+---
+
 Bounty **#2**
 
 Change wallet layout to look nicer using images which were in PoW wallet. I am considering working on this. Is anyone interested in such item? Anyone would like to support it?
