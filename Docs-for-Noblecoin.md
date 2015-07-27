@@ -5,3 +5,4 @@
 1.2. If you have bigger transactions it is advisable to split them into several addresses. Check out this wiki which provides more insight: https://github.com/eagleflies/noblecoin/wiki/Send-To-Several-Addresses-At-The-Same-Time
 2. Use newest wallet version which does not require regular maintenance. Go to web page http://noble.ilikebtc.com and choose latest wallet.
 3. Try to stake on regular basis e.g. at least several hours per week.
+4. Make sure clock shows correct time. recommended way to have clock show correct time is to configure your computer to sync it automatically
