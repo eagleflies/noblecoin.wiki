@@ -73,14 +73,8 @@ Q: I have just started my wallet for first time and **it does not sync**. Do you
 
 A: Your client should discover addresses of other clients via IRC. But this can take some time as sometimes client fails when connecting to IRC server and needs to wait to re-try. If you do not want to wait close the client and start it again using command 
 ```
-   noblecoin-qt -addnode=194.181.3.79'
+   noblecoin-qt -addnode=194.181.3.79
 ```
-
-***
-
-Q: I am not sure if I should try **PoW mining** as my computer is not that powerful.
-
-A: Please try it. Our PoW difficulty is quite low which means even with low end machine you should be able to mine a block from time to time.
 
 ***
 
