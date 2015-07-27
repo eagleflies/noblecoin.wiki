@@ -1,4 +1,4 @@
-Tips related to staking:
+**Tips related to staking:**
 
 1. Group your coins into transactions between 100 000 - 250 000 coins.
 1.1. If you have lots of smallish transactions it is a good idea to merge them together. This is explained by https://github.com/eagleflies/noblecoin/wiki/How-to-merge-several-smaller-transactions-into-bigger-one
