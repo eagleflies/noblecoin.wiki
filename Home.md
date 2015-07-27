@@ -1,3 +1,5 @@
+# Docs for Noblecoin
+
 **Tips related to staking:**
 
 1. Group your coins into transactions between 100 000 - 250 000 coins.
