@@ -4,7 +4,7 @@ Add click able help into wallet that brings you to a page and explains how to us
 
 Reward: 1000000
 
-Supporters: ?
+Supporters: Fishmaster42
 
 Proposed by: **Fishmaster42**
 
@@ -16,7 +16,7 @@ Build a irc link into the new wallet
 
 Reward: 1000000
 
-Supporters: ?
+Supporters: Fishmaster42
 
 Proposed by: **Fishmaster42**
 
@@ -28,9 +28,9 @@ Change wallet layout to look nicer using images which were in PoW wallet. I am c
 
 Reward: 1500000
 
-Supporters: ?
+Supporters: Fishmaster42
 
-Proposed by: eagleflies, Fishmaster42
+Proposed by: eagleflies,
 
 ---
 
