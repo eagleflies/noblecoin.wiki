@@ -1,8 +1,3 @@
-Q: I have X millions in my wallet which was split into 2 mil transactions few weeks ago. I have noticed earning way less interest recently. What's wrong?
-
-A: The reason is each time minting happens successful transaction is split into two halves. This way there is more competition between wallets which helps to secure network. However the drawback is you will have smaller and smaller transactions as time progresses which will be generating less interest. What you need to do is to merge many small transactions into one bigger (e.g. around 2 mil but anything in region 1-3 mil is reasonable) and send it to yourself. It is good idea to repeat this from time to time when you notice earning less.
-
-***
 Q: So I have to do to stake out a configuration file?
 
 A: No you don't. Staking happens automatically. 
