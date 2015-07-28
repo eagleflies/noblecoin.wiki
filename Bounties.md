@@ -8,7 +8,7 @@ Translation of our ANN thread into Greek and will start working on it when 0.07b
 
 Amount pledged so far: 200 000 NOBLE
 
-Supporters: eagleflies, Fishmaster42  DONE PAID IN FULL
+Supporters: eagleflies, Fishmaster42  DONE PAID IN FULL 700k Noble
 
 Proposed by: killerjoegreece
 
