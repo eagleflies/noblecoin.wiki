@@ -6,7 +6,7 @@ Bounty **#5**
 
 Translation of our ANN thread into Greek and will start working on it when 0.07btc are gathered or the equivalent in NOBLE. Payment will occur after i finish my work.
 
-Reward: 200000
+Reward: 200 000 NOBLE
 
 Supporters: eagleflies
 
@@ -17,7 +17,7 @@ Bounty **#4**
 
 Add click able help into wallet that brings you to a page and explains how to use the wallet in detail
 
-Reward: 1000000
+Reward: 1 000 000 NOBLE
 
 Supporters: Fishmaster42
 
@@ -29,7 +29,7 @@ Bounty **#3**
 
 Build a irc link into the new wallet
 
-Reward: 1000000
+Reward: 1 000 000 NOBLE
 
 Supporters: Fishmaster42
 
@@ -41,7 +41,7 @@ Bounty **#2**
 
 Change wallet layout to look nicer using images which were in PoW wallet. I am considering working on this. Is anyone interested in such item? Anyone would like to support it?
 
-Reward: 1500000
+Reward: 1 500 000 NOBLE
 
 Supporters: Fishmaster42
 
