@@ -53,7 +53,7 @@ Bounty **#1**
 
 Create documentation with images showing how to create several receiving addresses and how to split big transaction into several smaller ones within single transaction. This is the piece that HR has almost finished so I guess he will be the taker.
 
-Reward: **50 000 NOBLE**
+Reward: **50 000 NOBLE (paid)** 
 
 Proposed and supported by: eagleflies
 
