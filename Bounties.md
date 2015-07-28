@@ -2,7 +2,7 @@
 
 
 ***
-Bounty **#5**
+Bounty **#5** - **DONE**
 
 Translation of our ANN thread into Greek and will start working on it when 0.07btc are gathered or the equivalent in NOBLE. Payment will occur after i finish my work.
 
@@ -49,7 +49,7 @@ Proposed by: eagleflies,
 
 ---
 
-Bounty **#1**
+Bounty **#1** - **DONE**
 
 Create documentation with images showing how to create several receiving addresses and how to split big transaction into several smaller ones within single transaction. This is the piece that HR has almost finished so I guess he will be the taker.
 
