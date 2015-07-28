@@ -1,3 +1,8 @@
+**Everyone can suggest a bounty - the only requirement is the task has to be well defined. And everyone can chip in.**
+
+
+***
+
 Bounty **#4**
 
 Add click able help into wallet that brings you to a page and explains how to use the wallet in detail
