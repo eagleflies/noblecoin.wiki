@@ -6,9 +6,9 @@ Bounty **#5**
 
 Translation of our ANN thread into Greek and will start working on it when 0.07btc are gathered or the equivalent in NOBLE. Payment will occur after i finish my work.
 
-Reward: 700 000 NOBLE **(paid)**
+Reward: 910 000 NOBLE **(paid)**
 
-Supporters: eagleflies (200k), Fishmaster42 (500k)  
+Supporters: eagleflies (200k), Fishmaster42 (710k)  
 
 Proposed and executed by: killerjoegreece
 
