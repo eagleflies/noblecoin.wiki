@@ -6,11 +6,11 @@ Bounty **#5**
 
 Translation of our ANN thread into Greek and will start working on it when 0.07btc are gathered or the equivalent in NOBLE. Payment will occur after i finish my work.
 
-Amount pledged so far: 200 000 NOBLE
+Reward: 700 000 NOBLE **(paid)**
 
-Supporters: eagleflies, Fishmaster42  DONE PAID IN FULL 700k Noble
+Supporters: eagleflies (200k), Fishmaster42 (500k)  
 
-Proposed by: killerjoegreece
+Proposed and executed by: killerjoegreece
 
 ---
 Bounty **#4**
