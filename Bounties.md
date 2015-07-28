@@ -2,7 +2,17 @@
 
 
 ***
+Bounty **#5**
 
+Translation of our ANN thread into Greek and will start working on it when 0.07btc are gathered or the equivalent in NOBLE. Payment will occur after i finish my work.
+
+Reward: 200000
+
+Supporters: eagleflies
+
+Proposed by: killerjoegreece
+
+---
 Bounty **#4**
 
 Add click able help into wallet that brings you to a page and explains how to use the wallet in detail
