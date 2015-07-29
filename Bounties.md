@@ -10,7 +10,7 @@ Reward: 910 000 NOBLE **(paid)**
 
 Supporters: eagleflies (200k), Fishmaster42 (710k)  
 
-Proposed and executed by: killerjoegreece
+Proposed and executed by: **killerjoegreece**
 
 ---
 Bounty **#4**
