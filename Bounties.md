@@ -2,6 +2,17 @@
 
 
 ***
+Bounty **#6**
+
+Set up Noblecoin's faucet.
+
+Pledged amount: 1 000 000 NOBLE
+
+Supporters: james6546
+
+Proposed by: james6546
+
+---
 Bounty **#5** - **DONE**
 
 Translation of our ANN thread into Greek and will start working on it when 0.07btc are gathered or the equivalent in NOBLE. Payment will occur after i finish my work.
