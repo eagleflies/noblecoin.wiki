@@ -1,14 +1,32 @@
 **Everyone can suggest a bounty - the only requirement is the task has to be well defined. And everyone can chip in.**
 
+Bounty **#8**
 
-***
+Help / Tutorial Page / help videos
+
+Pledged amount: 2 500 000 NOBLE
+
+Create a web page with screen shots of the wallet. Create a minimum of three help sections for beginners. part one to cover sending, receiving, staking. The other two parts you may create, make it helpful and simple for newcomers. make us a section for future videos. Use our colors and graphics to showcase the new help page. This page will hopefully link to our help tab in the wallet (see bounty 4) 
+
+Bounty **#7**
+
+Noblecoin's faucet fund
+
+Pledged amount: 1 000 000 NOBLE
+
+Supporters: Fishmaster42
+
+Proposed by: Fishmaster42
+
+---
+
 Bounty **#6**
 
 Set up Noblecoin's faucet.
 
-Pledged amount: 1 000 000 NOBLE
+Pledged amount: 2 000 000 NOBLE
 
-Supporters: james6546
+Supporters: james6546, Fishmaster42
 
 Proposed by: james6546
 
@@ -26,9 +44,10 @@ Proposed and executed by: **killerjoegreece**
 ---
 Bounty **#4**
 
-Add click able help into wallet that brings you to a page and explains how to use the wallet in detail
+Add click able help link into the wallet possibly under the help tab? that brings you to our help page. 
+(see Bounty 8 for help page)
 
-Amount pledged so far: 1 000 000 NOBLE
+Amount pledged so far: 2 000 000 NOBLE
 
 Supporters: Fishmaster42
 
