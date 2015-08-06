@@ -8,9 +8,15 @@ Pledged amount: 2 500 000 NOBLE
 
 Create a web page with screen shots of the wallet. Create a minimum of three help sections for beginners. part one to cover sending, receiving, staking. The other two parts you may create, make it helpful and simple for newcomers. make us a section for future videos. Use our colors and graphics to showcase the new help page. This page will hopefully link to our help tab in the wallet (see bounty 4) 
 
+Supporters: Fishmaster42
+
+Proposed by: Fishmaster42
+
+---
+
 Bounty **#7**
 
-Noblecoin's faucet fund
+Noblecoin's faucet fund ( This Noble coin will be distributed via the faucet (see Bounty 6) 
 
 Pledged amount: 1 000 000 NOBLE
 
