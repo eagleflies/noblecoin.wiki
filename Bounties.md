@@ -53,7 +53,7 @@ Bounty **#4**
 Add click able help link into the wallet possibly under the help tab? that brings you to our help page. 
 (see Bounty 8 for help page)
 
-Amount pledged so far: 2 000 000 NOBLE
+Amount pledged so far: 2 500 000 NOBLE
 
 Supporters: Fishmaster42
 
@@ -65,7 +65,7 @@ Bounty **#3**
 
 Build a irc link into the new wallet
 
-Amount pledged so far: 1 000 000 NOBLE
+Amount pledged so far: 2 500 000 NOBLE
 
 Supporters: Fishmaster42
 
