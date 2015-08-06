@@ -77,7 +77,7 @@ Bounty **#2**
 
 Change wallet layout to look nicer using images which were in PoW wallet. I am considering working on this. Is anyone interested in such item? Anyone would like to support it?
 
-Amount pledged so far: 1 500 000 NOBLE
+Amount pledged so far: 2 500 000 NOBLE
 
 Supporters: Fishmaster42
 
