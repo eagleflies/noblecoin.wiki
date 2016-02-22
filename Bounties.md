@@ -73,7 +73,7 @@ Proposed by: **Fishmaster42**
 
 ---
 
-Bounty **#2**
+Bounty **#2** - **DONE**
 
 Change wallet layout to look nicer using images which were in PoW wallet. I am considering working on this. Is anyone interested in such item? Anyone would like to support it?
 
@@ -81,7 +81,7 @@ Amount pledged so far: 2 500 000 NOBLE
 
 Supporters: Fishmaster42
 
-Proposed by: eagleflies,
+Proposed and executed by: eagleflies,
 
 ---
 
