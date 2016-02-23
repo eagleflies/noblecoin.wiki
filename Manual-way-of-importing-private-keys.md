@@ -1,6 +1,5 @@
 # A. Procedure to get access to your money on PoS wallet:
  1. Start your PoW wallet and go to console
- 2. If wallet is encrypted run "_walletpassphrase password 900_". 900 means how long the wallet should be  unlocked in seconds. You may put bigger number there.
  2. enter "_listunspent_" - this command provides list of all incoming transactions 
  3. for each transaction run "_gettransaction transaction_id_" 
  4. for each address produced by "_gettransaction_" run "_dumpprivkey address_"
@@ -12,7 +11,6 @@
 
 # B. Slightly modified manual procedure
  1. Start your PoW wallet and go to console
- 2. If wallet is encrypted run "_walletpassphrase password 900_". 900 means how long the wallet should be  unlocked in seconds. You may put bigger number there.
  2. enter "_listreceivedbyaddress 1 true_" - this produces list of both empty and non empty addresses in your wallet
  3. [ REMOVED ]
  4. for each address produced by "_listreceivedbyaddress_" run "_dumpprivkey address_"
