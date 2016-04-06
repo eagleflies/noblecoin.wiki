@@ -1,5 +1,24 @@
 **Everyone can suggest a bounty - the only requirement is the task has to be well defined. And everyone can chip in.**
 
+Bounty **#10**
+
+Spring Staking Promotion - support staking by sending additional rewards
+
+Pledged amount so far: 1 000 000 NOBLE
+
+Percentage of coins being staked on regular basis dropped from above 20% to about 16%. It seems number of people decided to move their money onto exchanges and stopped staking. I would like to encourage the opposite trend.
+
+* Every 10th block being minted earns additional 100 NOBLE
+* Every 100th block being minted earns additional 1000 NOBLE
+* Every 1000th block being minted earns additional 10000 NOBLE
+* Every 10000th block being minted earns additional 100000 NOBLE
+
+Supporters: eagleflies (1 mln)
+
+Proposed by: eagleflies
+
+---
+
 Bounty **#9**
 
 Hard fork to make it possible for old transactions in wallets to be able to stake
@@ -44,9 +63,9 @@ Bounty **#6**
 
 Set up Noblecoin's faucet.
 
-Pledged amount: 2 000 000 NOBLE
+Pledged amount: 1 000 000 NOBLE
 
-Supporters: james6546, Fishmaster42
+Supporters: Fishmaster42
 
 Proposed by: james6546
 
