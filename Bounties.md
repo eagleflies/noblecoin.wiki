@@ -4,7 +4,7 @@ Bounty **#10**
 
 Spring Staking Promotion - support staking by sending additional rewards
 
-Pledged amount so far: 1 000 000 NOBLE
+Pledged amount so far: 1 000 000 NOBLE. This money is being used to pay rewards.
 
 Percentage of coins being staked on regular basis dropped from above 20% to about 16%. It seems number of people decided to move their money onto exchanges and stopped staking. I would like to encourage the opposite trend.
 
