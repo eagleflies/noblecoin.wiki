@@ -13,7 +13,7 @@ Percentage of coins being staked on regular basis dropped from above 20% to abou
 * Every 1000th block being minted earns additional 10000 NOBLE
 * Every 10000th block being minted earns additional 100000 NOBLE
 
-Supporters: eagleflies (1 mln), james6546 (1 mln), ?? (1 mln)
+Supporters: eagleflies (1 mln), james6546 (1 mln), Fishmaster42 (1 mln)
 
 Proposed by: eagleflies
 
