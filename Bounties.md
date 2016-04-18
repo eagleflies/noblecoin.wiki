@@ -23,11 +23,11 @@ Bounty **#9**
 
 Hard fork to make it possible for old transactions in wallets to be able to stake
 
-Pledged amount so far: 0 NOBLE
+Pledged amount so far: 700 000 NOBLE
 
 One of features implemented in PoS II is the idea to motivate users to keep staking often. Drawback of this approach is that users which start their wallets after several months of inactivity are not able to stake at all and in order to start staking they need to move their money within wallet. This resets age of coins being moved and allows them to begin staking.
 
-Supporters: 
+Supporters: Community fund (700k)
 
 Proposed by: cryptonit
 
