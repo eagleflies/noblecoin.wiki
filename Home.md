@@ -1,5 +1,11 @@
 # Docs for Noblecoin
 
+**Bounties**: https://github.com/eagleflies/noblecoin/wiki/Bounties
+
+**FAQ**: https://github.com/eagleflies/noblecoin/wiki/FAQ
+
+**Wallet tutorial**: http://cryptoprospectors.com/help/noble-wallet-help.html
+
 **Tips related to staking:**
 
 1. Group your coins into transactions between 100 000 - 250 000 coins.
@@ -9,10 +15,5 @@
 1. Try to stake on regular basis e.g. at least several hours per week.
 1. Make sure clock shows correct time. recommended way to have clock show correct time is to configure your computer to sync it automatically
 
-***
 
-**FAQ**: https://github.com/eagleflies/noblecoin/wiki/FAQ
 
-***
-
-**Bounties**: https://github.com/eagleflies/noblecoin/wiki/Bounties
