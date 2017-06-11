@@ -1,8 +1,10 @@
 # Docs for Noblecoin
 
-**Bounties**: https://github.com/eagleflies/noblecoin/wiki/Bounties
+**Download**: https://github.com/eagleflies/noblecoin/wiki/Download
 
 **FAQ**: https://github.com/eagleflies/noblecoin/wiki/FAQ
+
+**Bounties**: https://github.com/eagleflies/noblecoin/wiki/Bounties
 
 **Tips related to staking:**
 
